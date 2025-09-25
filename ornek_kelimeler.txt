@@ -1,0 +1,452 @@
+Inquiry: Araştırma
+Relation: İlişki
+Important: Önemli
+Conflict: Çatışma, anlaşmazlık
+Challenge: Zorluk, güçlük
+Division: Paylaştırma, bölüşme
+Implication: Muhtemel etki/sonuç
+Drawback: Sorun, sakınca
+Requirement: Gereksinim, ihtiyaç
+Save: Kurtarmak
+Convenience: Uygunluk, kolaylık
+Enhance: Geliştirmek, artırmak
+Detect: Tespit etmek
+Manipulate: Yönlendirmek
+Progress: Gelişmek, ilerlemek
+Transmit: Aktarmak, iletmek
+Inherit: Miras olarak almak
+Surround: Çevrelemek, kuşatmak
+Protect: Korumak
+Delicate: Hassas, zayıf
+Excessive: Aşırı, fazla
+Vigorous: Baskın, güçlü
+Elaborate: Karmaşık, ayrıntılı
+Swift: Hızlı, çabuk
+Mutual: Karşılıklı, ortak
+Convincing: İkna edici, inandırıcı
+Drastic: Ani, sert, güçlü
+Pure: Sade, saf
+Deny: İnkar etmek, geri çevirmek
+Hinder: Engellemek
+Suspend: Askıya almak
+Create: Yaratmak, icat etmek
+Eliminate: Yok etmek, ortadan kaldırmak
+Encompass: Kapsamak, içermek
+Distract: Dikkatini dağıtmak
+Solution: Çözüm
+Make up for: Telafi etmek
+Look up to: Hayran olmak
+Come up: with Önermek
+Let: İzin vermek
+Alter: Değiştirmek
+Research: Araştırma
+Define: Tanımlamak, betimlemek
+Consume: Tüketmek, harcamak
+Responsible: Sorumlu
+Prone: Savunmasız, zayıf
+Allow: İzin vermek, olanak sağlamak
+Provide: Sağlamak
+Destroy: Yok etmek
+Significantly: Önemli ölçüde, çok
+Reduce: Azalmak, azaltmak
+Burden: Yük
+Impact: Etki
+Confine: Sınırlandırmak
+Respond: Karşılık vermek
+Uncover: Açığa çıkarmak, ortaya koymak
+Reverse: Engellemek, tersine çevirmek
+Modify: Değiştirmek
+Vague: Belirsiz
+Partial: Kısmen
+Notable: Kayda değer
+Predict: Tahmin etmek, öngörmek
+Experience: Tecrübe etmek
+Intense: Yoğun
+Evidence: Kanıt
+Flourish: Gelişmek, ilerlemek
+Lead to: Sebep olmak, yol açmak
+Objective: Amaç, hedef
+Accelerate: Hızlandırmak
+Available: Mevcut
+Resist: Direnmek
+Rule out: Hesaba katmamak
+Indicate: Göstermek, ortaya koymak
+Evaluate: Değerlendirmek
+Look after: Bakmak, ilgilenmek
+Make up: Oluşturmak
+Obtain: Elde etmek
+Harmful: Zararlı
+Increase: Artmak, artırmak
+Include: İçermek, kapsamak
+Attract: Etkilemek
+Depend on: Bağlı olmak
+Develop: Gelişmek, geliştirmek
+Explore: Keşfetmek, aramak
+Establish: Kurmak, inşa etmek
+Influence: Etki
+Solve: Çözmek
+Propose: Önermek, tavsiye etmek
+Approve: Onaylamak
+Expect: Ummak
+Affect: Etkilemek
+Cause: Sebep olmak, yol açmak
+Determine: Belirlemek
+Hazardous: Tehlikeli
+Desire: Arzulamak
+Vulnerable: Savunmasız, hassas
+Struggle: Mücadele
+Face: Yüzleşmek, karşılaşmak
+Willing: İstekli, hevesli
+Escape: Kurtulmak, kaçmak
+Measure: Tedbir, önlem
+Observe: Gözlemlemek
+Incredible: İnanılmaz
+Force: Güç, kuvvet
+Examine: İncelemek
+Extensively: Kapsamlı bir şekilde
+Attention: Dikkat
+Notorious: Namı kötü, kötü şöhretli
+Avoid: Kaçınmak
+Gain: Kazanmak, elde etmek
+Deliberate: Kasten, bilerek
+Diverse: Çeşitli, farklı
+Support: Desteklemek
+Follow: Takip etmek
+Contribute to: Katkıda bulunmak
+Require: Gerektirmek
+Benefit: Fayda, yarar
+Sustain: Sürdürmek
+Prompt: Hızlı, çabuk
+Deal with: Ele almak, ilgilenmek
+Notice: Fark etmek
+Attend: Katılmak
+Reputation: Ün, şöhret
+Represent: Temsil etmek
+Assume: Var saymak, farz etmek
+Massive: Büyük, devasa
+Exposure: Maruz kalma
+Addicted: Bağımlı
+Cope with: Ele almak, ilgilenmek
+Describe: Tasvir etmek
+Reach: Erişmek, ulaşmak
+Sound: Mantıklı
+Display: Göstermek, ortaya koymak
+Compare: Karşılaştırmak
+Virtually: Yaklaşık
+Cost: Maliyet
+Advance: Gelişme, ilerleme
+Process: Süreç
+Accompany: Eşlik etmek
+Legitimate: Yasal, meşru
+Merely: Sadece, yalnız
+Distinguish: Ayırt etmek
+Pressure: Baskı
+Quit: Bırakmak
+Incentive: Teşvik
+Purpose: Amaç, hedef
+Feature: Özellik
+Primary: Ana, temel
+Obstacle: Engel
+Compelling: İkna edici, inandırıcı
+Ambiguous: Belirsiz, net olmayan
+Discover: Keşfetmek
+Accept: Kabul etmek
+Conduct: Uygulamak, yapmak
+Bring about: Sebep olmak
+Turn down: Reddetmek, geri çevirmek
+Offer: Tavsiye etmek, önermek
+View: Görüş, bakış açısı
+Believe: İnanmak
+Emerge: Ortaya çıkmak
+Assert: İleri sürmek, iddia etmek
+Means: Yol, yöntem
+Pattern: Şekil, kalıp, desen
+Endure: Katlanmak
+Contain: İçermek
+Demand: Talep, istek
+Rely on: Güvenmek, bağlı olmak
+Call off: İptal etmek
+Decline: Azalmak
+Prove: İspatlamak
+Promote: Geliştirmek, artırmak
+Utilize: Kullanmak, faydalanmak
+Encourage: Teşvik etmek
+Relatively: Nispeten
+Consequence: Sonuç
+Comprehend: Anlamak
+Accessible: Erişilebilir, mevcut
+Constitute: Oluşturmak
+Regard: Dikkate almak, düşünmek
+Cognitive: Bilişsel
+Threaten: Tehdit etmek
+Clear: Açık, net
+Failure: Başarısızlık
+Significant: Önemli, kayda değer
+Controversial: Tartışmalı
+Associated with: İlgili, alakalı, bağlantılı
+Difficulty: Zorluk, güçlük
+Suitable: Uygun, müsait
+Issue: Konu, mesele
+Rate: Oran, miktar
+Production: Üretim
+Boost: Artırmak, yükseltmek
+Ability: Beceri, yetenek
+Strike: Etkilemek
+Behaviour: Davranış
+Profound: Derin, büyük
+Accurate: Doğru, net
+Consistent: Tutarlı
+Figure out: Anlamak, çözmek
+Ensure: Garanti etmek
+Overtake: Aşmak, geçmek
+Lack: Eksik, yoksun
+Refuse: Geri çevirmek
+Result in: Sebep olmak
+Aware: Farkında, bilincinde
+Engage in: Katılmak, dahil olmak
+Occur: Olmak, meydana gelmek
+Opinion: Fikir, düşünce
+Numerous: Sayısız, çok
+Adopt: Benimsemek, kabul etmek
+Appropriate: Uygun
+Treat: Davranmak
+Diverse: Çeşitli, farklı
+Regulate: Düzenlemek
+Clarify: Açıklamak, izah etmek
+Disrupt: Bozmak, zarar vermek
+Exploitation: Sömürme, istismar
+Allocate: Pay etmek, tahsis etmek
+Viable: Uygulanabilir, geçerli
+Urgent: Acil
+Give up: pes etmek, vazgeçmek
+Arbitrary: Rastgele, kazara
+Jeopardize: Tehlikeye atmak
+Conscious: Farkında, bilincinde
+Strengthen: Güçlendirmek
+Drop: Azalmak, azaltmak
+Prohibit: Yasaklamak
+Unique: Eşsiz, tek
+Exceed: Aşmak, geçmek
+Maintain: İleri sürmek, devam etmek
+Mandatory: Zorunlu
+Range from: Değişkenlik göstermek
+Capable: Becerikli, hünerli
+Reject: Geri çevirmek
+Consist of: den oluşmak, meydana gelmek
+Noteworthy: Kayda değer, önemli
+Disappear: Yok olmak, gözden kaybolmak
+Colonize: Yaşamak, bir yere yerleşmek
+Species: Tür, çeşit
+Overcome: Üstesinden gelmek
+Estimate: Tahmin etmek, ön görmek
+State: İfade etmek, söylemek
+Emphasize: Vurgulamak
+Base on: Temellendirmek, dayanmak
+Enable: Olanak sağlamak
+Identify: Belirlemek, tanımlamak
+Revise: Gözden geçirmek
+Explain: Açıklamak, izah etmek
+Discuss: Tartışmak
+Condition: Koşul / Hastalık
+Especially: Özellikle
+Preserve: Korumak, muhafaza etmek
+Deforestation: Çölleşme
+Exist: Var olmak
+Shift: Değişmek
+Common: Yaygın, ortak
+Remarkable: Kayda değer, göze çarpan
+Abandon: Terk etmek
+Acknowledge: Kabul etmek
+Expand: Yayılmak
+Feasible: Uygulanabilir
+Initially: İlk olarak
+Melt: Erimek
+Opportunity: Fırsat
+Trigger: Tetiklemek
+Widespread: Yaygın
+Revolutionize: Değiştirmek
+Relieve: Azaltmak, ferahlatmak
+Priority: Öncelik
+Surpass: Aşmak, geçmek
+Assumption: Varsayım
+Coincide with: Rastlaşmak
+Overlook: Görmezden gelmek
+Irreversible: Geri alınamaz
+Launch: Başlamak, başlatmak
+Carry out: Yapmak, uygulamak
+Decrease: Azalmak, azaltmak
+Hospitable: Konuksever
+Distinctive: Seçkin
+Offspring: Yavru, evlat
+Eradicate: Kökünü kazımak
+Accuse of: Suçlamak
+Condemn: Kınamak
+Sustainable: Sürdürülebilir
+Enormous: Devasa
+Reluctant: İsteksiz
+Plausible: Mantıklı
+Dramatically: Önemli ölçüde, çok
+Take into account: Hesaba katmak
+Diagnose: Tanı koymak
+Vary: Değişiklik göstermek
+Triumph: Zafer
+Hereditary: Kalıtımsal
+Undisputed: Tartışmasız
+Violate: İhlal etmek
+Intervene: Araya girmek, müdahale etmek
+Committed to: Kendini adamış
+Deteriorate: Kötüleşmek
+Suspend: Askıya almak
+Persist: Devam etmek, ısrar etmek
+Vibrant: Enerjik, canlı
+Indispensable: Elzem, gerekli, temel
+Unprecedented: Eşi benzeri görülmemiş
+Stem from: Kaynaklanmak
+Initiate: Başlamak
+Indigenous: Yerli, yerel
+Considerably: Önemli ölçüde
+Groundbreaking: Çığır açan
+Neglect: Göz ardı etmek
+Convince: İkna etmek
+Perceive: Anlamak, algılamak
+Prominent: Göze çarpan
+Mislead: Yanıltmak
+Reveal: Açığa çıkarmak, ortaya koymak
+Pose: Göstermek, arz etmek
+Share: Paylaşmak
+Discuss: Tartışmak
+Concerned: Endişeli
+Recognize: Tanımak, fark etmek
+Extinction: Yok olma
+Useful: Kullanışlı
+Conclusion: Sonuç
+Trustworthy: Güvenilir
+Assess: Değerlendirmek
+Discriminate: Ayrım yapmak
+Require: Gerektirmek
+Regarding: Alakalı, ilgili
+Seek: Aramak, araştırmak
+Persuade: İkna etmek
+Reach: Erişmek, ulaşmak
+Harness: Faydalanmak, kullanmak
+Permanent: Kalıcı
+Supply: Kaynak
+Spread: Yayılmak, yaymak
+Devastate: Ortadan kaldırmak
+Wonder: Merak etmek
+Achieve: Elde etmek, başarmak
+Brilliant: Muhteşem, harika
+Gain: Elde etmek, kazanmak
+Suffer: Açı çekmek
+Talent: Yetenek, beceri
+Complicated: Karmaşık
+Belief: İnanç
+Prevail: Yayılmak
+Structure: Yapı
+Promise: Söz vermek
+Scarce: Kıt, yetersiz, eksik
+Inseparable: Ayrılmaz
+Admire: Hayran olmak
+Proper: Uygun, müsait
+Incidental: Kazara, rastgele
+Derive from: Kökünden gelmek
+Attempt: Teşebbüs etmek
+Distinguished: Seçkin, ünlü
+Encounter: Karşılaşmak
+Attribute: Özellik
+Convey: Aktarmak, iletmek
+Defeat: Yenmek, üstesinden gelmek
+Rebel against: İsyan etmek
+Interpretation: Yorum
+Knowledge: Bilgi
+Restricted: Kısıtlayıcı
+Resist: Direnmek, karşı çıkmak
+Driving force: İtici güç
+Adverse: İstenmeyen kötü
+Disorder: Bozukluk
+Debate: Tartışma
+Invent: İcat etmek
+Application: Uygulama
+Aid: Yardım etmek
+Current: Güncel
+Catastrophe: Felaket
+Alleviate: Azaltmak, hafifletmek
+Dissatisfied: Tatmin olmayan
+Join: Katılmak
+Collaboration: İşbirliği
+Teem with: Dolu olmak
+Completely: Tamamen, bütünüyle
+Propose: Önermek
+Inspire: Etkilemek, ilham vermek
+Necessary: Gerekli
+Underlying: Altında yatan
+Retain: Sürdürmek, devam etmek
+Joint: Ortak, karşılıklı
+Reflect: Yansıtmak
+Highlight: Vurgulamak
+Vast: Geniş, büyük
+Event: Olay, etkinlik
+Expenditure: Gider, harcama
+Combine: Birleştirmek
+Remain: Durumunu korumak,sürdürmek
+Award: Ödül
+Reasonable: Mantıklı, makul
+Fragile: Hassas, kırılgan
+Precaution: Tedbir, önlem
+Remnant: Kalıntı
+Corruption: Yolsuzluk, yozlaşma
+Wander: Dolaşmak
+Stretch: Uzanmak
+Emigrate: Göç etmek
+Intricate: Karmaşık
+Tremendous: Devasa
+Proximity: Yakınlık
+Devote: Adamak
+Steady: İstikrarlı
+Slight: Hafif, az
+Import: İthal etmek
+Sparse: Seyrek
+Affluence: Zenginlik
+Vital: Önemli
+Distribution: Dağıtım
+Exhausted: Tükenmiş
+Aspiration: Arzu
+Defect: Kusur
+Exception: İstisna
+Settle: Yerleşmek
+Conviction: Kanaat
+Abundance: Bolluk
+Internal: Dâhili
+Draw on: Yararlanmak
+Put forward: İleri sürmek
+Notably: Özellikle
+Prosperous: Zengin
+Invent: İcat etmek
+Consult: Danışmak
+Experiment: Deney
+Cultivate: Yetiştirmek
+Fierce: Şiddetli
+Embrace: Benimsemek
+Excavate: Kazı yapmak
+Counterpart: Mevkidaş
+Provision: Koşul
+Call for: Gerektirmek
+Prospect: Olasılık
+Account for: Nedenini açıklamak, oluşturmak
+Stimulate: Uyarmak
+Acquire: Kazanmak
+Vigorous: Güçlü, sağlam
+Appeal: Cezp etmek
+Set up: Kurmak
+Investigate: Araştırmak
+Efficacy: Etki, tesir
+Run into: Rast gelmek
+Urgent: Acil
+Manifest: Ortaya koymak
+Deprivation: Yoksunluk
+Privilege: Ayrıcalık
+Raise: Artırmak
+Impose: Dayatmak
+Apparent: Belirgin, görünür
+Do away with: Yürürlükten kaldırmak
+Substitution: Yerine geçme

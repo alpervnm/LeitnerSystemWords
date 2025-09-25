@@ -1,0 +1,17 @@
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.csproj.AssemblyReference.cache
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.AssemblyInfoInputs.cache
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.AssemblyInfo.cs
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.csproj.CoreCompileInputs.cache
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\KelimeOgrenme.exe
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\KelimeOgrenme.deps.json
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\KelimeOgrenme.runtimeconfig.json
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\KelimeOgrenme.dll
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\KelimeOgrenme.pdb
+C:\Users\Alper\Desktop\Kelime\bin\Debug\net6.0-windows\Newtonsoft.Json.dll
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOg.63CEE9DC.Up2Date
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.dll
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\refint\KelimeOgrenme.dll
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.pdb
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\KelimeOgrenme.genruntimeconfig.cache
+C:\Users\Alper\Desktop\Kelime\obj\Debug\net6.0-windows\ref\KelimeOgrenme.dll

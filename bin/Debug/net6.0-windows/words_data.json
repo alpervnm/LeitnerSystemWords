@@ -1,0 +1,4070 @@
+[
+  {
+    "English": "Inquiry",
+    "Turkish": "Araştırma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Relation",
+    "Turkish": "İlişki",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:26:35.7794474+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Important",
+    "Turkish": "Önemli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Conflict",
+    "Turkish": "Çatışma, anlaşmazlık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Challenge",
+    "Turkish": "Zorluk, güçlük",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:39:48.27368+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Division",
+    "Turkish": "Paylaştırma, bölüşme",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Implication",
+    "Turkish": "Muhtemel etki/sonuç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Drawback",
+    "Turkish": "Sorun, sakınca",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T02:11:30.3568478+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Requirement",
+    "Turkish": "Gereksinim, ihtiyaç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Save",
+    "Turkish": "Kurtarmak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:31:51.0420848+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Convenience",
+    "Turkish": "Uygunluk, kolaylık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Enhance",
+    "Turkish": "Geliştirmek, artırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Detect",
+    "Turkish": "Tespit etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Manipulate",
+    "Turkish": "Yönlendirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Progress",
+    "Turkish": "Gelişmek, ilerlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Transmit",
+    "Turkish": "Aktarmak, iletmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Inherit",
+    "Turkish": "Miras olarak almak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Surround",
+    "Turkish": "Çevrelemek, kuşatmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Protect",
+    "Turkish": "Korumak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Delicate",
+    "Turkish": "Hassas, zayıf",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:30:02.6888717+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Excessive",
+    "Turkish": "Aşırı, fazla",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vigorous",
+    "Turkish": "Baskın, güçlü",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Elaborate",
+    "Turkish": "Karmaşık, ayrıntılı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Swift",
+    "Turkish": "Hızlı, çabuk",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Mutual",
+    "Turkish": "Karşılıklı, ortak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Convincing",
+    "Turkish": "İkna edici, inandırıcı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Drastic",
+    "Turkish": "Ani, sert, güçlü",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Pure",
+    "Turkish": "Sade, saf",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T02:53:16.1928325+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Deny",
+    "Turkish": "İnkar etmek, geri çevirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Hinder",
+    "Turkish": "Engellemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Suspend",
+    "Turkish": "Askıya almak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Create",
+    "Turkish": "Yaratmak, icat etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Eliminate",
+    "Turkish": "Yok etmek, ortadan kaldırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Encompass",
+    "Turkish": "Kapsamak, içermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Distract",
+    "Turkish": "Dikkatini dağıtmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Solution",
+    "Turkish": "Çözüm",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Make up for",
+    "Turkish": "Telafi etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Look up to",
+    "Turkish": "Hayran olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Come up",
+    "Turkish": "with Önermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Let",
+    "Turkish": "İzin vermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Alter",
+    "Turkish": "Değiştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Research",
+    "Turkish": "Araştırma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Define",
+    "Turkish": "Tanımlamak, betimlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Consume",
+    "Turkish": "Tüketmek, harcamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Responsible",
+    "Turkish": "Sorumlu",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prone",
+    "Turkish": "Savunmasız, zayıf",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Allow",
+    "Turkish": "İzin vermek, olanak sağlamak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:32:25.0241509+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Provide",
+    "Turkish": "Sağlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Destroy",
+    "Turkish": "Yok etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Significantly",
+    "Turkish": "Önemli ölçüde, çok",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reduce",
+    "Turkish": "Azalmak, azaltmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Burden",
+    "Turkish": "Yük",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Impact",
+    "Turkish": "Etki",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Confine",
+    "Turkish": "Sınırlandırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Respond",
+    "Turkish": "Karşılık vermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Uncover",
+    "Turkish": "Açığa çıkarmak, ortaya koymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reverse",
+    "Turkish": "Engellemek, tersine çevirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Modify",
+    "Turkish": "Değiştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vague",
+    "Turkish": "Belirsiz",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Partial",
+    "Turkish": "Kısmen",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Notable",
+    "Turkish": "Kayda değer",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Predict",
+    "Turkish": "Tahmin etmek, öngörmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Experience",
+    "Turkish": "Tecrübe etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Intense",
+    "Turkish": "Yoğun",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Evidence",
+    "Turkish": "Kanıt",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Flourish",
+    "Turkish": "Gelişmek, ilerlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Lead to",
+    "Turkish": "Sebep olmak, yol açmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Objective",
+    "Turkish": "Amaç, hedef",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accelerate",
+    "Turkish": "Hızlandırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Available",
+    "Turkish": "Mevcut",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Resist",
+    "Turkish": "Direnmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Rule out",
+    "Turkish": "Hesaba katmamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Indicate",
+    "Turkish": "Göstermek, ortaya koymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Evaluate",
+    "Turkish": "Değerlendirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Look after",
+    "Turkish": "Bakmak, ilgilenmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Make up",
+    "Turkish": "Oluşturmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Obtain",
+    "Turkish": "Elde etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Harmful",
+    "Turkish": "Zararlı",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:32:09.8253923+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Increase",
+    "Turkish": "Artmak, artırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Include",
+    "Turkish": "İçermek, kapsamak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:30:42.3559815+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 2,
+    "WrongCount": 1
+  },
+  {
+    "English": "Attract",
+    "Turkish": "Etkilemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Depend on",
+    "Turkish": "Bağlı olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Develop",
+    "Turkish": "Gelişmek, geliştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Explore",
+    "Turkish": "Keşfetmek, aramak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Establish",
+    "Turkish": "Kurmak, inşa etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Influence",
+    "Turkish": "Etki",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Solve",
+    "Turkish": "Çözmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Propose",
+    "Turkish": "Önermek, tavsiye etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Approve",
+    "Turkish": "Onaylamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Expect",
+    "Turkish": "Ummak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Affect",
+    "Turkish": "Etkilemek",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:25:31.8641719+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Cause",
+    "Turkish": "Sebep olmak, yol açmak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:28:49.8613618+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 2,
+    "WrongCount": 1
+  },
+  {
+    "English": "Determine",
+    "Turkish": "Belirlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Hazardous",
+    "Turkish": "Tehlikeli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Desire",
+    "Turkish": "Arzulamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vulnerable",
+    "Turkish": "Savunmasız, hassas",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Struggle",
+    "Turkish": "Mücadele",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Face",
+    "Turkish": "Yüzleşmek, karşılaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Willing",
+    "Turkish": "İstekli, hevesli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Escape",
+    "Turkish": "Kurtulmak, kaçmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Measure",
+    "Turkish": "Tedbir, önlem",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Observe",
+    "Turkish": "Gözlemlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Incredible",
+    "Turkish": "İnanılmaz",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Force",
+    "Turkish": "Güç, kuvvet",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Examine",
+    "Turkish": "İncelemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Extensively",
+    "Turkish": "Kapsamlı bir şekilde",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Attention",
+    "Turkish": "Dikkat",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:29:39.8538004+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 2,
+    "WrongCount": 0
+  },
+  {
+    "English": "Notorious",
+    "Turkish": "Namı kötü, kötü şöhretli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Avoid",
+    "Turkish": "Kaçınmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Gain",
+    "Turkish": "Kazanmak, elde etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Deliberate",
+    "Turkish": "Kasten, bilerek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Diverse",
+    "Turkish": "Çeşitli, farklı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Support",
+    "Turkish": "Desteklemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Follow",
+    "Turkish": "Takip etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Contribute to",
+    "Turkish": "Katkıda bulunmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Require",
+    "Turkish": "Gerektirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Benefit",
+    "Turkish": "Fayda, yarar",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:25:48.0162267+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Sustain",
+    "Turkish": "Sürdürmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prompt",
+    "Turkish": "Hızlı, çabuk",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Deal with",
+    "Turkish": "Ele almak, ilgilenmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Notice",
+    "Turkish": "Fark etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Attend",
+    "Turkish": "Katılmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reputation",
+    "Turkish": "Ün, şöhret",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Represent",
+    "Turkish": "Temsil etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Assume",
+    "Turkish": "Var saymak, farz etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Massive",
+    "Turkish": "Büyük, devasa",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exposure",
+    "Turkish": "Maruz kalma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Addicted",
+    "Turkish": "Bağımlı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Cope with",
+    "Turkish": "Ele almak, ilgilenmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Describe",
+    "Turkish": "Tasvir etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reach",
+    "Turkish": "Erişmek, ulaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Sound",
+    "Turkish": "Mantıklı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Display",
+    "Turkish": "Göstermek, ortaya koymak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:48:06.8693899+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Compare",
+    "Turkish": "Karşılaştırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Virtually",
+    "Turkish": "Yaklaşık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Cost",
+    "Turkish": "Maliyet",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Advance",
+    "Turkish": "Gelişme, ilerleme",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Process",
+    "Turkish": "Süreç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accompany",
+    "Turkish": "Eşlik etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Legitimate",
+    "Turkish": "Yasal, meşru",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Merely",
+    "Turkish": "Sadece, yalnız",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Distinguish",
+    "Turkish": "Ayırt etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Pressure",
+    "Turkish": "Baskı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Quit",
+    "Turkish": "Bırakmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Incentive",
+    "Turkish": "Teşvik",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Purpose",
+    "Turkish": "Amaç, hedef",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:28:05.1134406+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Feature",
+    "Turkish": "Özellik",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Primary",
+    "Turkish": "Ana, temel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Obstacle",
+    "Turkish": "Engel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Compelling",
+    "Turkish": "İkna edici, inandırıcı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Ambiguous",
+    "Turkish": "Belirsiz, net olmayan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Discover",
+    "Turkish": "Keşfetmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accept",
+    "Turkish": "Kabul etmek",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:24:56.98375+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Conduct",
+    "Turkish": "Uygulamak, yapmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Bring about",
+    "Turkish": "Sebep olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Turn down",
+    "Turkish": "Reddetmek, geri çevirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Offer",
+    "Turkish": "Tavsiye etmek, önermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "View",
+    "Turkish": "Görüş, bakış açısı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Believe",
+    "Turkish": "İnanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Emerge",
+    "Turkish": "Ortaya çıkmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Assert",
+    "Turkish": "İleri sürmek, iddia etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Means",
+    "Turkish": "Yol, yöntem",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:50:08.6110114+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Pattern",
+    "Turkish": "Şekil, kalıp, desen",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Endure",
+    "Turkish": "Katlanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Contain",
+    "Turkish": "İçermek",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:30:03.6190851+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Demand",
+    "Turkish": "Talep, istek",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T01:42:50.6966001+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Rely on",
+    "Turkish": "Güvenmek, bağlı olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Call off",
+    "Turkish": "İptal etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Decline",
+    "Turkish": "Azalmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prove",
+    "Turkish": "İspatlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Promote",
+    "Turkish": "Geliştirmek, artırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Utilize",
+    "Turkish": "Kullanmak, faydalanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Encourage",
+    "Turkish": "Teşvik etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Relatively",
+    "Turkish": "Nispeten",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Consequence",
+    "Turkish": "Sonuç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Comprehend",
+    "Turkish": "Anlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accessible",
+    "Turkish": "Erişilebilir, mevcut",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:30:04.2565699+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Constitute",
+    "Turkish": "Oluşturmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Regard",
+    "Turkish": "Dikkate almak, düşünmek",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:32:57.2070798+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 0,
+    "WrongCount": 1
+  },
+  {
+    "English": "Cognitive",
+    "Turkish": "Bilişsel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Threaten",
+    "Turkish": "Tehdit etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Clear",
+    "Turkish": "Açık, net",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Failure",
+    "Turkish": "Başarısızlık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Significant",
+    "Turkish": "Önemli, kayda değer",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Controversial",
+    "Turkish": "Tartışmalı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Associated with",
+    "Turkish": "İlgili, alakalı, bağlantılı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Difficulty",
+    "Turkish": "Zorluk, güçlük",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Suitable",
+    "Turkish": "Uygun, müsait",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Issue",
+    "Turkish": "Konu, mesele",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Rate",
+    "Turkish": "Oran, miktar",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Production",
+    "Turkish": "Üretim",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:25:32.4818574+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Boost",
+    "Turkish": "Artırmak, yükseltmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Ability",
+    "Turkish": "Beceri, yetenek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Strike",
+    "Turkish": "Etkilemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Behaviour",
+    "Turkish": "Davranış",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Profound",
+    "Turkish": "Derin, büyük",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accurate",
+    "Turkish": "Doğru, net",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Consistent",
+    "Turkish": "Tutarlı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Figure out",
+    "Turkish": "Anlamak, çözmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Ensure",
+    "Turkish": "Garanti etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Overtake",
+    "Turkish": "Aşmak, geçmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Lack",
+    "Turkish": "Eksik, yoksun",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Refuse",
+    "Turkish": "Geri çevirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Result in",
+    "Turkish": "Sebep olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Aware",
+    "Turkish": "Farkında, bilincinde",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Engage in",
+    "Turkish": "Katılmak, dahil olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Occur",
+    "Turkish": "Olmak, meydana gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Opinion",
+    "Turkish": "Fikir, düşünce",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Numerous",
+    "Turkish": "Sayısız, çok",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Adopt",
+    "Turkish": "Benimsemek, kabul etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Appropriate",
+    "Turkish": "Uygun",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Treat",
+    "Turkish": "Davranmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Diverse",
+    "Turkish": "Çeşitli, farklı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Regulate",
+    "Turkish": "Düzenlemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Clarify",
+    "Turkish": "Açıklamak, izah etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Disrupt",
+    "Turkish": "Bozmak, zarar vermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exploitation",
+    "Turkish": "Sömürme, istismar",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Allocate",
+    "Turkish": "Pay etmek, tahsis etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Viable",
+    "Turkish": "Uygulanabilir, geçerli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Urgent",
+    "Turkish": "Acil",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Give up",
+    "Turkish": "pes etmek, vazgeçmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Arbitrary",
+    "Turkish": "Rastgele, kazara",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Jeopardize",
+    "Turkish": "Tehlikeye atmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Conscious",
+    "Turkish": "Farkında, bilincinde",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Strengthen",
+    "Turkish": "Güçlendirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Drop",
+    "Turkish": "Azalmak, azaltmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prohibit",
+    "Turkish": "Yasaklamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Unique",
+    "Turkish": "Eşsiz, tek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exceed",
+    "Turkish": "Aşmak, geçmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Maintain",
+    "Turkish": "İleri sürmek, devam etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Mandatory",
+    "Turkish": "Zorunlu",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Range from",
+    "Turkish": "Değişkenlik göstermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Capable",
+    "Turkish": "Becerikli, hünerli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reject",
+    "Turkish": "Geri çevirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Consist of",
+    "Turkish": "den oluşmak, meydana gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Noteworthy",
+    "Turkish": "Kayda değer, önemli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Disappear",
+    "Turkish": "Yok olmak, gözden kaybolmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Colonize",
+    "Turkish": "Yaşamak, bir yere yerleşmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Species",
+    "Turkish": "Tür, çeşit",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Overcome",
+    "Turkish": "Üstesinden gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Estimate",
+    "Turkish": "Tahmin etmek, ön görmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "State",
+    "Turkish": "İfade etmek, söylemek",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T02:34:10.2432869+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Emphasize",
+    "Turkish": "Vurgulamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Base on",
+    "Turkish": "Temellendirmek, dayanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Enable",
+    "Turkish": "Olanak sağlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Identify",
+    "Turkish": "Belirlemek, tanımlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Revise",
+    "Turkish": "Gözden geçirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Explain",
+    "Turkish": "Açıklamak, izah etmek",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:39:42.0504268+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Discuss",
+    "Turkish": "Tartışmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Condition",
+    "Turkish": "Koşul / Hastalık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Especially",
+    "Turkish": "Özellikle",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Preserve",
+    "Turkish": "Korumak, muhafaza etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Deforestation",
+    "Turkish": "Çölleşme",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exist",
+    "Turkish": "Var olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Shift",
+    "Turkish": "Değişmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Common",
+    "Turkish": "Yaygın, ortak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Remarkable",
+    "Turkish": "Kayda değer, göze çarpan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Abandon",
+    "Turkish": "Terk etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Acknowledge",
+    "Turkish": "Kabul etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Expand",
+    "Turkish": "Yayılmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Feasible",
+    "Turkish": "Uygulanabilir",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Initially",
+    "Turkish": "İlk olarak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Melt",
+    "Turkish": "Erimek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Opportunity",
+    "Turkish": "Fırsat",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Trigger",
+    "Turkish": "Tetiklemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Widespread",
+    "Turkish": "Yaygın",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Revolutionize",
+    "Turkish": "Değiştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Relieve",
+    "Turkish": "Azaltmak, ferahlatmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Priority",
+    "Turkish": "Öncelik",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Surpass",
+    "Turkish": "Aşmak, geçmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Assumption",
+    "Turkish": "Varsayım",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Coincide with",
+    "Turkish": "Rastlaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Overlook",
+    "Turkish": "Görmezden gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Irreversible",
+    "Turkish": "Geri alınamaz",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Launch",
+    "Turkish": "Başlamak, başlatmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Carry out",
+    "Turkish": "Yapmak, uygulamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Decrease",
+    "Turkish": "Azalmak, azaltmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Hospitable",
+    "Turkish": "Konuksever",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Distinctive",
+    "Turkish": "Seçkin",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Offspring",
+    "Turkish": "Yavru, evlat",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Eradicate",
+    "Turkish": "Kökünü kazımak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Accuse of",
+    "Turkish": "Suçlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Condemn",
+    "Turkish": "Kınamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Sustainable",
+    "Turkish": "Sürdürülebilir",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Enormous",
+    "Turkish": "Devasa",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reluctant",
+    "Turkish": "İsteksiz",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Plausible",
+    "Turkish": "Mantıklı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Dramatically",
+    "Turkish": "Önemli ölçüde, çok",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Take into account",
+    "Turkish": "Hesaba katmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Diagnose",
+    "Turkish": "Tanı koymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vary",
+    "Turkish": "Değişiklik göstermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Triumph",
+    "Turkish": "Zafer",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Hereditary",
+    "Turkish": "Kalıtımsal",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Undisputed",
+    "Turkish": "Tartışmasız",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Violate",
+    "Turkish": "İhlal etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Intervene",
+    "Turkish": "Araya girmek, müdahale etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Committed to",
+    "Turkish": "Kendini adamış",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Deteriorate",
+    "Turkish": "Kötüleşmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Suspend",
+    "Turkish": "Askıya almak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Persist",
+    "Turkish": "Devam etmek, ısrar etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vibrant",
+    "Turkish": "Enerjik, canlı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Indispensable",
+    "Turkish": "Elzem, gerekli, temel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Unprecedented",
+    "Turkish": "Eşi benzeri görülmemiş",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Stem from",
+    "Turkish": "Kaynaklanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Initiate",
+    "Turkish": "Başlamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Indigenous",
+    "Turkish": "Yerli, yerel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Considerably",
+    "Turkish": "Önemli ölçüde",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Groundbreaking",
+    "Turkish": "Çığır açan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Neglect",
+    "Turkish": "Göz ardı etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Convince",
+    "Turkish": "İkna etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Perceive",
+    "Turkish": "Anlamak, algılamak",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T02:12:54.2528279+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Prominent",
+    "Turkish": "Göze çarpan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Mislead",
+    "Turkish": "Yanıltmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reveal",
+    "Turkish": "Açığa çıkarmak, ortaya koymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Pose",
+    "Turkish": "Göstermek, arz etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Share",
+    "Turkish": "Paylaşmak",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:25:06.1607514+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Discuss",
+    "Turkish": "Tartışmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Concerned",
+    "Turkish": "Endişeli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Recognize",
+    "Turkish": "Tanımak, fark etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Extinction",
+    "Turkish": "Yok olma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Useful",
+    "Turkish": "Kullanışlı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Conclusion",
+    "Turkish": "Sonuç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Trustworthy",
+    "Turkish": "Güvenilir",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Assess",
+    "Turkish": "Değerlendirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Discriminate",
+    "Turkish": "Ayrım yapmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Require",
+    "Turkish": "Gerektirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Regarding",
+    "Turkish": "Alakalı, ilgili",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Seek",
+    "Turkish": "Aramak, araştırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Persuade",
+    "Turkish": "İkna etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reach",
+    "Turkish": "Erişmek, ulaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Harness",
+    "Turkish": "Faydalanmak, kullanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Permanent",
+    "Turkish": "Kalıcı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Supply",
+    "Turkish": "Kaynak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Spread",
+    "Turkish": "Yayılmak, yaymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Devastate",
+    "Turkish": "Ortadan kaldırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Wonder",
+    "Turkish": "Merak etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Achieve",
+    "Turkish": "Elde etmek, başarmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Brilliant",
+    "Turkish": "Muhteşem, harika",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Gain",
+    "Turkish": "Elde etmek, kazanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Suffer",
+    "Turkish": "Açı çekmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Talent",
+    "Turkish": "Yetenek, beceri",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Complicated",
+    "Turkish": "Karmaşık",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:25:08.6658207+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Belief",
+    "Turkish": "İnanç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prevail",
+    "Turkish": "Yayılmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Structure",
+    "Turkish": "Yapı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Promise",
+    "Turkish": "Söz vermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Scarce",
+    "Turkish": "Kıt, yetersiz, eksik",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:29:44.0659722+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 2,
+    "WrongCount": 0
+  },
+  {
+    "English": "Inseparable",
+    "Turkish": "Ayrılmaz",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Admire",
+    "Turkish": "Hayran olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Proper",
+    "Turkish": "Uygun, müsait",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Incidental",
+    "Turkish": "Kazara, rastgele",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Derive from",
+    "Turkish": "Kökünden gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Attempt",
+    "Turkish": "Teşebbüs etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Distinguished",
+    "Turkish": "Seçkin, ünlü",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Encounter",
+    "Turkish": "Karşılaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Attribute",
+    "Turkish": "Özellik",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:27:24.9975112+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Convey",
+    "Turkish": "Aktarmak, iletmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Defeat",
+    "Turkish": "Yenmek, üstesinden gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Rebel against",
+    "Turkish": "İsyan etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Interpretation",
+    "Turkish": "Yorum",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Knowledge",
+    "Turkish": "Bilgi",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Restricted",
+    "Turkish": "Kısıtlayıcı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Resist",
+    "Turkish": "Direnmek, karşı çıkmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Driving force",
+    "Turkish": "İtici güç",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Adverse",
+    "Turkish": "İstenmeyen kötü",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Disorder",
+    "Turkish": "Bozukluk",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Debate",
+    "Turkish": "Tartışma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Invent",
+    "Turkish": "İcat etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Application",
+    "Turkish": "Uygulama",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Aid",
+    "Turkish": "Yardım etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Current",
+    "Turkish": "Güncel",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Catastrophe",
+    "Turkish": "Felaket",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Alleviate",
+    "Turkish": "Azaltmak, hafifletmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Dissatisfied",
+    "Turkish": "Tatmin olmayan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Join",
+    "Turkish": "Katılmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Collaboration",
+    "Turkish": "İşbirliği",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Teem with",
+    "Turkish": "Dolu olmak",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:29:15.0940373+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 0,
+    "WrongCount": 1
+  },
+  {
+    "English": "Completely",
+    "Turkish": "Tamamen, bütünüyle",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Propose",
+    "Turkish": "Önermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Inspire",
+    "Turkish": "Etkilemek, ilham vermek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Necessary",
+    "Turkish": "Gerekli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Underlying",
+    "Turkish": "Altında yatan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Retain",
+    "Turkish": "Sürdürmek, devam etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Joint",
+    "Turkish": "Ortak, karşılıklı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Reflect",
+    "Turkish": "Yansıtmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Highlight",
+    "Turkish": "Vurgulamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vast",
+    "Turkish": "Geniş, büyük",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Event",
+    "Turkish": "Olay, etkinlik",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Expenditure",
+    "Turkish": "Gider, harcama",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Combine",
+    "Turkish": "Birleştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Remain",
+    "Turkish": "Durumunu korumak,sürdürmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Award",
+    "Turkish": "Ödül",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:26:09.9268905+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Reasonable",
+    "Turkish": "Mantıklı, makul",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Fragile",
+    "Turkish": "Hassas, kırılgan",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Precaution",
+    "Turkish": "Tedbir, önlem",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T01:44:16.2405988+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 0,
+    "WrongCount": 1
+  },
+  {
+    "English": "Remnant",
+    "Turkish": "Kalıntı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Corruption",
+    "Turkish": "Yolsuzluk, yozlaşma",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Wander",
+    "Turkish": "Dolaşmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Stretch",
+    "Turkish": "Uzanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Emigrate",
+    "Turkish": "Göç etmek",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:41:19.4987112+03:00",
+    "ReviewCount": 2,
+    "CorrectCount": 1,
+    "WrongCount": 1
+  },
+  {
+    "English": "Intricate",
+    "Turkish": "Karmaşık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Tremendous",
+    "Turkish": "Devasa",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Proximity",
+    "Turkish": "Yakınlık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Devote",
+    "Turkish": "Adamak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Steady",
+    "Turkish": "İstikrarlı",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Slight",
+    "Turkish": "Hafif, az",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Import",
+    "Turkish": "İthal etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Sparse",
+    "Turkish": "Seyrek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Affluence",
+    "Turkish": "Zenginlik",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vital",
+    "Turkish": "Önemli",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-23T05:28:41.7296353+03:00",
+    "ReviewCount": 4,
+    "CorrectCount": 2,
+    "WrongCount": 2
+  },
+  {
+    "English": "Distribution",
+    "Turkish": "Dağıtım",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exhausted",
+    "Turkish": "Tükenmiş",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Aspiration",
+    "Turkish": "Arzu",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Defect",
+    "Turkish": "Kusur",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Exception",
+    "Turkish": "İstisna",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Settle",
+    "Turkish": "Yerleşmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Conviction",
+    "Turkish": "Kanaat",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Abundance",
+    "Turkish": "Bolluk",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Internal",
+    "Turkish": "Dâhili",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Draw on",
+    "Turkish": "Yararlanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Put forward",
+    "Turkish": "İleri sürmek",
+    "BoxNumber": 2,
+    "LastReviewed": "2025-09-24T01:34:33.516041+03:00",
+    "ReviewCount": 1,
+    "CorrectCount": 1,
+    "WrongCount": 0
+  },
+  {
+    "English": "Notably",
+    "Turkish": "Özellikle",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prosperous",
+    "Turkish": "Zengin",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Invent",
+    "Turkish": "İcat etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Consult",
+    "Turkish": "Danışmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Experiment",
+    "Turkish": "Deney",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Cultivate",
+    "Turkish": "Yetiştirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Fierce",
+    "Turkish": "Şiddetli",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Embrace",
+    "Turkish": "Benimsemek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Excavate",
+    "Turkish": "Kazı yapmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Counterpart",
+    "Turkish": "Mevkidaş",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Provision",
+    "Turkish": "Koşul",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Call for",
+    "Turkish": "Gerektirmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Prospect",
+    "Turkish": "Olasılık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Account for",
+    "Turkish": "Nedenini açıklamak, oluşturmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Stimulate",
+    "Turkish": "Uyarmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Acquire",
+    "Turkish": "Kazanmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Vigorous",
+    "Turkish": "Güçlü, sağlam",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Appeal",
+    "Turkish": "Cezp etmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Set up",
+    "Turkish": "Kurmak",
+    "BoxNumber": 1,
+    "LastReviewed": "2025-09-24T02:04:07.3040703+03:00",
+    "ReviewCount": 3,
+    "CorrectCount": 1,
+    "WrongCount": 2
+  },
+  {
+    "English": "Investigate",
+    "Turkish": "Araştırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Efficacy",
+    "Turkish": "Etki, tesir",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Run into",
+    "Turkish": "Rast gelmek",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Urgent",
+    "Turkish": "Acil",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Manifest",
+    "Turkish": "Ortaya koymak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Deprivation",
+    "Turkish": "Yoksunluk",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Privilege",
+    "Turkish": "Ayrıcalık",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Raise",
+    "Turkish": "Artırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Impose",
+    "Turkish": "Dayatmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Apparent",
+    "Turkish": "Belirgin, görünür",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Do away with",
+    "Turkish": "Yürürlükten kaldırmak",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  },
+  {
+    "English": "Substitution",
+    "Turkish": "Yerine geçme",
+    "BoxNumber": 1,
+    "LastReviewed": "0001-01-01T00:00:00",
+    "ReviewCount": 0,
+    "CorrectCount": 0,
+    "WrongCount": 0
+  }
+]
